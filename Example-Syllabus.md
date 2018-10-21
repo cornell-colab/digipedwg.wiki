@@ -1,7 +1,7 @@
 # 400 Years of American Literature and Culture
 
 ## Section One: Beginning-1900
-* "[Three Versions of the Iroquois Creation Story]"(http://coursesite.uhcl.edu/HSH/Whitec/texts/Amerind/origins/AmindorsIroquois.htm)
+* [Three Versions of the Iroquois Creation Story](http://coursesite.uhcl.edu/HSH/Whitec/texts/Amerind/origins/AmindorsIroquois.htm)
 * [Declaration of Independence](https://en.wikipedia.org/wiki/United_States_Declaration_of_Independence), Thomas Jefferson (1776)
 * [Dupin](https://en.wikipedia.org/wiki/C._Auguste_Dupin) Stories: "[The Murders In the Rue Morgue](https://en.wikipedia.org/wiki/The_Murders_in_the_Rue_Morgue)" (1841), "[The Mystery of Marie Roget](https://en.wikipedia.org/wiki/The_Mystery_of_Marie_Rog%C3%AAt)" (1842), "[The Purloined Letter](https://en.wikipedia.org/wiki/The_Purloined_Letter)" (1844), Edgar Allen Poe
 * [Resistance to Civil Government (Civil Disobedience)](https://en.wikipedia.org/wiki/Civil_Disobedience_(Thoreau)), Henry David Thoreau (1849)
