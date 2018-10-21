@@ -8,8 +8,10 @@ October 25: Teaching Digital Writing
 
 ## Upcoming Sessions
 November 1: Effective Student Presentations
-November 15: Wikipedia in the Classroom*
+
+November 15: Wikipedia in the Classroom
 * this session is a supplement to the November 8 Wikipedia Editing workshop led by Susette Newberry. For more information about this workshop, please click [here](http://events.cornell.edu/event/wikipedia_editing_workshop_4054). 
+
 November 29: Turning Essays to Podcasts
 
 # Logistics
