@@ -12,5 +12,5 @@ November 15: Wikipedia in the Classroom*
 * this session is a supplement to the November 8 Wikipedia Editing workshop led by Susette Newberry. For more information about this workshop, please click [here](http://events.cornell.edu/event/wikipedia_editing_workshop_4054). 
 November 29: Turning Essays to Podcasts
 
-Logistics
+# Logistics
 All DigiPed meetings will take place at the Digital CoLab (Olin Library 701) at 3:30pm. 
