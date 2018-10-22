@@ -1,5 +1,3 @@
-This is a made-up syllabus we will build assignments around in working group sessions. This way, we can build real assignments instead of hypothetical ones, while using texts/themes that are general enough so as to be easily replaced. 
- 
 # 400 Years of American Literature and Culture
 
 ## Section One: Beginning-1900
