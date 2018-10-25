@@ -27,4 +27,10 @@ Class blogs are often a first choice for instructors wanting to integrate techno
 
 [Teaching with Blogs](https://www.insidehighered.com/blogs/gradhacker/teaching-blogs), Stephanie Hedge (Ball State University)
 
-How does one evaluate digital writing?
+# How does one evaluate digital writing?
+
+[How are you going to grade this?’: Evaluating Classroom Blogs](https://www.chronicle.com/blogs/profhacker/how-are-you-going-to-grade-this-evaluating-classroom-blogs/24935), Julie Meloni & Jeffrey McClurkin
+
+[Integrating, Evaluating, and Managing Blogging in the Classroom](https://www.chronicle.com/blogs/profhacker/integrating-evaluatingmanaging-blogging-in-the-classroom/22626), Julie Meloni
+
+[Pedagogy and the Class Blog](http://www.samplereality.com/2009/08/14/pedagogy-and-the-class-blog/), Mark Sample (Davidson College)
