@@ -9,6 +9,7 @@ Given that this term can encompass just about anything, I appreciate the definit
 
 Rather than focus on platforms, Harris' definitions gets at the larger concepts behind digital writing. Rather than asking "how do I fit a blog into my class," the question becomes about what kinds of writing are _meant_ to be read on screens (not just the computer screen) rather than the page (and why). Blogs serve important functional purposes, but how can a blog or a larger digital essay work conceptually alongside course materials? How does the open-ended, infinitely editable nature of a blog allow you to achieve different learning objectives than a single, structured, narrative?
 
+# General Digital Writing Resources
 [Digital Writing: Third-Order Thinking in the Digital Humanities](http://hybridpedagogy.org/digital-writing-uprising-third-order-thinking-in-the-digital-humanities/), Sean Michael Morris (University of Mary Washington)
 
 [Using Blogs in The Classroom](https://lsa.umich.edu/content/dam/sweetland-assets/sweetland-documents/teachingresources/UsingBlogsInTheClassroom/UsingBlogsintheClassroom.pdf), University of Michigan Sweetland Center for Writing
@@ -19,6 +20,7 @@ Rather than focus on platforms, Harris' definitions gets at the larger concepts 
 [The Twitter Essay](http://hybridpedagogy.org/the-twitter-essay/), Jesse Stommel (University of Mary Washington)
 
 [Twessays and Composition in the Digital Age](http://hybridpedagogy.org/twessays-and-composition-in-the-digital-age/), Donna M. Alexander (University College Cork)
+
 
 # Project Ideas
 
