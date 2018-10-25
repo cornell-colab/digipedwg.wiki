@@ -5,7 +5,7 @@ Class blogs are often a first choice for instructors wanting to integrate techno
 Given that this term can encompass just about anything, I appreciate the definition Joseph Harris gives in his Digital Essay assignment (link below):
 > "digital essay—a piece of writing meant to be read on the screen rather than on the page"
 
-Rather than focus on platforms, Harris' definition gets at the larger concept behind digital writing. Rather than asking "how do I fit a blog into my class," the question becomes about what kinds of writing are _meant_ to be read on screens (not just the computer screen) rather than the page (and why). 
+Rather than focus on platforms, Harris' definition gets at the larger concept behind digital writing. Rather than asking "how do I fit a blog into my class," the question becomes about what kinds of writing are _meant_ to be read on screens (not just the computer screen) rather than the page (and why). Blogs serve important functional purposes, but how can a blog or a larger digital essay work conceptually alongside course materials?
 
 [Digital Writing: Third-Order Thinking in the Digital Humanities](http://hybridpedagogy.org/digital-writing-uprising-third-order-thinking-in-the-digital-humanities/), Sean Michael Morris (University of Mary Washington)
 
