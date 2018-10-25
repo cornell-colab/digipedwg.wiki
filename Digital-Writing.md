@@ -2,21 +2,29 @@ Class blogs are often a first choice for instructors wanting to integrate techno
 
 # What is digital writing?
 
-[Digital Writing: Third-Order Thinking in the Digital Humanities](http://hybridpedagogy.org/digital-writing-uprising-third-order-thinking-in-the-digital-humanities/), Sean Michael Morris
+[Digital Writing: Third-Order Thinking in the Digital Humanities](http://hybridpedagogy.org/digital-writing-uprising-third-order-thinking-in-the-digital-humanities/), Sean Michael Morris (University of Mary Washington)
 
-
+[Using Blogs in The Classroom](https://lsa.umich.edu/content/dam/sweetland-assets/sweetland-documents/teachingresources/UsingBlogsInTheClassroom/UsingBlogsintheClassroom.pdf), University of Michigan Sweetland Center for Writing
 
 # Social Media & Digital Writing
-[Beyond Academic Twitter: Social Media and the Evolution of Scholarly Publication](http://hybridpedagogy.org/beyond-academic-twitter/), Leila Walker
+[Beyond Academic Twitter: Social Media and the Evolution of Scholarly Publication](http://hybridpedagogy.org/beyond-academic-twitter/), Leila Walker (St. Lawrence University)
 
-[The Twitter Essay](http://hybridpedagogy.org/the-twitter-essay/), Jesse Stommel
+[The Twitter Essay](http://hybridpedagogy.org/the-twitter-essay/), Jesse Stommel (University of Mary Washington)
 
-[Twessays and Composition in the Digital Age](http://hybridpedagogy.org/twessays-and-composition-in-the-digital-age/), Donna M. Alexander
+[Twessays and Composition in the Digital Age](http://hybridpedagogy.org/twessays-and-composition-in-the-digital-age/), Donna M. Alexander (University College Cork)
 
 # Project Ideas
-[A Claim in 140 Characters: Live-Tweeting in the Composition Classroom](https://jitp.commons.gc.cuny.edu/a-claim-in-140-characters-live-tweeting-in-the-composition-classroom/), Shannon Drucker
 
-[Our Stories of Becoming a College Student: A Digital Writing Project for First Year Students](https://jitp.commons.gc.cuny.edu/our-stories-of-becoming-a-college-student-a-digital-writing-project-for-first-year-students/), Philip Kreniske, Karen Goodlad, Jennifer Sears, sandra Cheng
+[Digital Essays](http://www.idmaajournal.org/category/digital-essays/), (Journal of Digital Media Arts and Practice)
 
-[The Pretense of Neutrality: Twitter, Digital Literacy, and First-Year Writing](http://hybridpedagogy.org/pretense-neutrality/), Trevor Hoag
+[A Claim in 140 Characters: Live-Tweeting in the Composition Classroom](https://jitp.commons.gc.cuny.edu/a-claim-in-140-characters-live-tweeting-in-the-composition-classroom/), Shannon Drucker (Boston University)
 
+[Our Stories of Becoming a College Student: A Digital Writing Project for First Year Students](https://jitp.commons.gc.cuny.edu/our-stories-of-becoming-a-college-student-a-digital-writing-project-for-first-year-students/), Philip Kreniske (Columbia), Karen Goodlad (CUNY), Jennifer Sears (CUNY), Sandra Cheng (CUNY)
+
+[The Pretense of Neutrality: Twitter, Digital Literacy, and First-Year Writing](http://hybridpedagogy.org/pretense-neutrality/), Trevor Hoag (Christopher Newport University)
+
+[English 211s: Digital Writing](https://sites.duke.edu/english211s_01_s2013/digital-essay-2/), Joseph Harris (Duke)
+
+[Teaching with Blogs](https://www.insidehighered.com/blogs/gradhacker/teaching-blogs), Stephanie Hedge (Ball State University)
+
+How does one evaluate digital writing?
