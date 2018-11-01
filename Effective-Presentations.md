@@ -8,8 +8,8 @@ Presentation Strategies
 
 Slideware Strategies
 (slideware is the term for presentation formats built on slides, such as Powerpoint)
-* Lessig-Style
-* * [Presentation Styles: What style should you use?](https://support.office.com/en-us/article/presentation-styles-what-style-should-you-use-7977da84-78c1-49f8-b5b1-c42c94274e1c), Ellen Finkelstein (Microsoft)
+Lessig-Style
+* [Presentation Styles: What style should you use?](https://support.office.com/en-us/article/presentation-styles-what-style-should-you-use-7977da84-78c1-49f8-b5b1-c42c94274e1c), Ellen Finkelstein (Microsoft)
 * Pecha Kucha
 * * [Pecha Kucha: Get To The Powerpoint in 20 Slides Then Sit the Hell Down](https://www.wired.com/2007/08/st-pechakucha/), Daniel Pink (Wired)
 * * [Pecha Kucha 20x20 Tips for Presenters](https://www.pechakucha.org/cities/london-ontario/blogs/tips-for-presenters), Janic Gorayeb (PechaKucha Blog)
@@ -19,6 +19,10 @@ Slideware Strategies
 * * [The 10/20/30 Rule of Powerpoint](https://guykawasaki.com/the_102030_rule/), Guy Kawasaki (Personal Blog)
 
 Visual Aid Design Strategies
-
+* [Creating Visual Aids that Really Work](http://ecgcoaching.com/library/ps/powerpoint.php), EGC Coaching
 
 How does one deliver a presentation? 
+* [How to Give an Academic Talk v5.2](http://pne.people.si.umich.edu/PDF/howtotalk.pdf), Paul Edwards (University of Michigan)
+* [Improving Presentation Style](https://teachingcenter.wustl.edu/resources/teaching-methods/lectures/improving-presentation-style/), Teaching Center at Washington University in St. Louis
+* [Preparing Your Presentation](https://uwaterloo.ca/centre-for-teaching-excellence/teaching-resources/teaching-tips/lecturing-and-presenting/delivery/preparing-your-presentation), Center for Teaching Excellence at University of Waterloo
+
