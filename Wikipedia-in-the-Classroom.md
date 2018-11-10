@@ -4,6 +4,7 @@
 [Welcome to Wikipedia](https://outreach.wikimedia.org/w/index.php?title=File:Welcome_to_Wikipedia_brochure_EN,_for_print.pdf) (Wikipedia)
 
 [Reviews of Lazy Virtues: Teaching Writing in the Age of Wikipedia](https://en.wikisource.org/wiki/Reviews_of_Lazy_Virtues:_Teaching_Writing_in_the_Age_of_Wikipedia) (Wikisource)
+
 [What Students Can Learn by Writing For Wikipedia](https://www.npr.org/sections/ed/2017/02/22/515244025/what-students-can-learn-by-writing-for-wikipedia) (NPR)
 
 # Is Wikipedia a reliable and trustworthy resource?
@@ -37,7 +38,7 @@
 # How do I get a Wikipedia class project started?
 [Editing and Contributing to Wikipedia](http://guides.library.cornell.edu/wikipedia) (Cornell University Library)
 
-[What to Do Before the Term Starts](https://outreach.wikimedia.org/wiki/File:The_Essentials_-_Wikipedia_Education_Program_US_Canada.pdf)(Wikimedia)
+[What to Do Before the Term Starts](https://outreach.wikimedia.org/wiki/File:The_Essentials_-_Wikipedia_Education_Program_US_Canada.pdf) (Wikimedia)
 
 [A 12-Week Assignment to Write a Wikipedia Article](https://outreach.wikimedia.org/wiki/File:Sample_Syllabus_for_Wikipedia_assignment.pdf) (Wikimedia)
 
