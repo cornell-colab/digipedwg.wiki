@@ -13,8 +13,22 @@ It is also worth pointing out that podcasting (a portmanteau of "iPod" and "broa
 
 
 # How can audio stories be used in the classroom?
+[Cult of Pedagogy Ep. 44 Show Notes: Bring Podcasts Into Your Classroom With Listen Current](https://www.cultofpedagogy.com/episode-44/), Jennifer Gonzalez, host
+
+[Podcasting: Scaffolding Conceptual Understanding in Writing](http://www.csun.edu/~krowlands/Content/Academic_Resources/Technology/pak-podcasts.pdf), Mira Pak (Cal State Northridge)
 
 # What are some examples of podcast/audio storytelling assignments?
+
+[Basic Podcasting Assignment Recipe](https://mediacommons.psu.edu/faculty/instructors-guide-to-media-activities/basic-podcasting-assignment/), Penn State Media Commons
+
+[Podcasting In The Classroom](http://at.blogs.wm.edu/podcasting-in-the-classroom/), Julia Kaziewicz (College of William and Mary)
+
+[Ideas for Assignments Using Podcasts](https://kenyon.libguides.com/c.php?g=280050&p=2131438), Kenyon College
+
+[Hear This! Podcasts as an Assessment Tool in Higher Education](https://teachingblog.mcgill.ca/2013/06/19/hear-this-podcasts-as-an-assessment-tool-in-higher-education/), Chris Buddle (McGill University)
+
+[Podcast/Paper: Having Students Do One Assignment In Multiple Media](https://www.hastac.org/blogs/ericsdet/2014/02/07/11-podcastpaper-having-students-do-one-assignment-multiple-media), Eric Detweiler (Middle Tennessee State University)
+
 
 # How do you make (create & publish) a podcast?
 
@@ -31,5 +45,6 @@ For a more in-depth overview of recording in Audacity, as well as some Cornell-s
 # How do you assess a podcast?
 
 # Fair Use & Copyright Resources
+[Why Is Copyright Important? & Free Media Library](https://mediacommons.psu.edu/free-media-library/), Penn State Media Commons
 
 # Recording Release Form
