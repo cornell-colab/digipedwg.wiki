@@ -17,6 +17,7 @@ It is also worth pointing out that podcasting (a portmanteau of "iPod" and "broa
 
 [Podcasting: Scaffolding Conceptual Understanding in Writing](http://www.csun.edu/~krowlands/Content/Academic_Resources/Technology/pak-podcasts.pdf), Mira Pak (Cal State Northridge)
 
+
 # What are some examples of podcast/audio storytelling assignments?
 
 [Basic Podcasting Assignment Recipe](https://mediacommons.psu.edu/faculty/instructors-guide-to-media-activities/basic-podcasting-assignment/), Penn State Media Commons
@@ -40,7 +41,10 @@ It is also worth pointing out that podcasting (a portmanteau of "iPod" and "broa
 
 [Podcasting Basics Part 4: Hosting and Distribution](https://transom.org/2016/podcasting-basics-part-4-hosting-distribution/)
 
-For a more in-depth overview of recording in Audacity, as well as some Cornell-specific resources, view this [resource doc.](https://drive.google.com/file/d/18NCreOnD04V96cTjFD8g7A7ckq3c3KdC/view?usp=sharing)
+For a more in-depth overview of recording in Audacity, as well as some Cornell-specific resources, view this [resource doc] from the Digital Co-Lab (https://drive.google.com/file/d/18NCreOnD04V96cTjFD8g7A7ckq3c3KdC/view?usp=sharing)
+
+[Podcasting and Audio Storytelling](https://guides.lib.umich.edu/podcasting), University of Michigan Research Guides
+
 
 # How do you assess a podcast?
 
@@ -52,7 +56,14 @@ For a more in-depth overview of recording in Audacity, as well as some Cornell-s
 
 [Podcast Rubric](http://innoteach.net/wp-content/uploads/2010/03/Podcast-Rubrics.pdf), [Innoteach](http://innoteach.net/)
 
-# Fair Use & Copyright Resources
-[Why Is Copyright Important? & Free Media Library](https://mediacommons.psu.edu/free-media-library/), Penn State Media Commons
 
-# Recording Release Form
+# Fair Use & Copyright Resources
+[Why Is Copyright Important? & Free Media Library](https://mediacommons.psu.edu/free-media-library/), Penn State Media Commons (this includes a long list of public domain image and audio sources)
+
+[Copyright: What You Can and Cannot Borrow / Creative Commons](https://kenyon.libguides.com/c.php?g=280050&p=2135749), Kenyon Library Guides
+
+[Copyright Information Center](https://copyright.cornell.edu/), Cornell University
+
+# Recording Release Forms
+[Scholarly Communications Toolkit](https://scholarworks.duke.edu/copyright-advice/scholarly-communications-toolkit/), Duke ScholarWorks
+This website features multiple customizable release forms for communications work, including interview recording.
