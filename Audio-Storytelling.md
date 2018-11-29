@@ -33,6 +33,14 @@ It is worth pointing out that podcasting (a portmanteau of "iPod" and "broadcast
 # How do you script an audio story?
 [How To Write a Podcast Script](https://live365.com/blog/how-to-write-a-podcast-script/), Michelle Ruoff (Live 365)
 
+[Podcast Scripting: How Do I Write A Podcast Script?](https://www.thepodcasthost.com/planning/podcast-scripting/), Colin Gray (The Podcast Host)
+
+[Scripts For A Podcast Intro](https://producer.musicradiocreative.com/scripts-for-a-podcast-intro/), Andrea Herrera (Music Radio Creative)
+
+[Scripts For A Great Podcast Outro](https://producer.musicradiocreative.com/scripts-great-podcast-outro/), Andrea Herrera (Music Radio Creative)
+
+[Sample Podcast Outline & Script](http://lnmedialab.blogspot.com/2012/01/sample-podcast-outline-and-script.html), LN Media Lab
+
 # How do you make (create & publish) a podcast?
 
 [Podcasting Basics Part 1: Voice Recording](https://transom.org/2015/podcasting-basics-part-1-voice-recording-gear/)
