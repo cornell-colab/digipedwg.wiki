@@ -31,7 +31,7 @@ It is worth pointing out that podcasting (a portmanteau of "iPod" and "broadcast
 [Podcast/Paper: Having Students Do One Assignment In Multiple Media](https://www.hastac.org/blogs/ericsdet/2014/02/07/11-podcastpaper-having-students-do-one-assignment-multiple-media), Eric Detweiler (Middle Tennessee State University)
 
 # How do you script an audio story?
-[How To Write a Podcast Script](https://live365.com/blog/how-to-write-a-podcast-script/)
+[How To Write a Podcast Script](https://live365.com/blog/how-to-write-a-podcast-script/), Michelle Ruoff (Live 365)
 
 # How do you make (create & publish) a podcast?
 
