@@ -44,6 +44,14 @@ For a more in-depth overview of recording in Audacity, as well as some Cornell-s
 
 # How do you assess a podcast?
 
+[Student Thoughts About Podcasting Assignments](http://at.blogs.wm.edu/student-thoughts-about-podcasting-assignments/), Evan Cordulack (College of William and Mary)
+
+[Four Mistakes I Made When Assigning Podcasts](https://www.chronicle.com/blogs/profhacker/four-mistakes-i-made-when-assigning-podcasts/41377), Evan Cordulack (College of William and Mary)
+
+[Podcast Rubric](https://www2.uwstout.edu/content/profdev/rubrics/podcastrubric.html), University of Wisconsin-Stout
+
+[Podcast Rubric](http://innoteach.net/wp-content/uploads/2010/03/Podcast-Rubrics.pdf), [Innoteach](http://innoteach.net/)
+
 # Fair Use & Copyright Resources
 [Why Is Copyright Important? & Free Media Library](https://mediacommons.psu.edu/free-media-library/), Penn State Media Commons
 
