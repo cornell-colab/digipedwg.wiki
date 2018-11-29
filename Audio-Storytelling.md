@@ -62,6 +62,8 @@ For a more in-depth overview of recording in Audacity, as well as some Cornell-s
 # Fair Use & Copyright Resources
 [Why Is Copyright Important? & Free Media Library](https://mediacommons.psu.edu/free-media-library/), Penn State Media Commons (this includes a long list of public domain image and audio sources)
 
+[Images: a guide to finding visual resources](https://guides.library.cornell.edu/findimages), Cornell Library
+
 [Copyright: What You Can and Cannot Borrow / Creative Commons](https://kenyon.libguides.com/c.php?g=280050&p=2135749), Kenyon Library Guides
 
 [Copyright Information Center](https://copyright.cornell.edu/), Cornell University
