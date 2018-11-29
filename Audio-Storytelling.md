@@ -30,6 +30,8 @@ It is worth pointing out that podcasting (a portmanteau of "iPod" and "broadcast
 
 [Podcast/Paper: Having Students Do One Assignment In Multiple Media](https://www.hastac.org/blogs/ericsdet/2014/02/07/11-podcastpaper-having-students-do-one-assignment-multiple-media), Eric Detweiler (Middle Tennessee State University)
 
+# How do you script an audio story?
+[How To Write a Podcast Script](https://live365.com/blog/how-to-write-a-podcast-script/)
 
 # How do you make (create & publish) a podcast?
 
@@ -46,7 +48,7 @@ For a more in-depth overview of recording in Audacity, as well as some Cornell-s
 [Podcasting and Audio Storytelling](https://guides.lib.umich.edu/podcasting), University of Michigan Research Guides
 
 
-# How do you assess a podcast?
+# How do you assess an audio assignment?
 
 [Student Thoughts About Podcasting Assignments](http://at.blogs.wm.edu/student-thoughts-about-podcasting-assignments/), Evan Cordulack (College of William and Mary)
 
