@@ -45,6 +45,6 @@
 
 [A 12-Week Assignment to Write a Wikipedia Article](https://outreach.wikimedia.org/wiki/File:Sample_Syllabus_for_Wikipedia_assignment.pdf) (Wikimedia)
 
-[Editing and Contributing to Wikipedia](https://guides.library.cornell.edu/wikipedia), Suzette Newberry (Cornell Ubiversity Library)
+[Editing and Contributing to Wikipedia](https://guides.library.cornell.edu/wikipedia), Susette Newberry (Cornell Ubiversity Library)
 
 [Teach With Wikipedia](https://wikiedu.org/teach-with-wikipedia/) (WikiEdu)
