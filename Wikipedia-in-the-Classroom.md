@@ -39,12 +39,10 @@
 [Introduction to Digital Writing](https://canvas.instructure.com/courses/836528/pages/week-1-introductions?module_item_id=5467394), Adeline Koh
 
 # How do I get a Wikipedia class project started?
-[Editing and Contributing to Wikipedia](http://guides.library.cornell.edu/wikipedia) (Cornell University Library)
+[Editing and Contributing to Wikipedia](http://guides.library.cornell.edu/wikipedia), Susette Newberry (Cornell University Library)
 
 [What to Do Before the Term Starts](https://outreach.wikimedia.org/wiki/File:The_Essentials_-_Wikipedia_Education_Program_US_Canada.pdf) (Wikimedia)
 
 [A 12-Week Assignment to Write a Wikipedia Article](https://outreach.wikimedia.org/wiki/File:Sample_Syllabus_for_Wikipedia_assignment.pdf) (Wikimedia)
-
-[Editing and Contributing to Wikipedia](https://guides.library.cornell.edu/wikipedia), Susette Newberry (Cornell Ubiversity Library)
 
 [Teach With Wikipedia](https://wikiedu.org/teach-with-wikipedia/) (WikiEdu)
