@@ -1,5 +1,6 @@
 # What is Wikipedia?
-[Five Pillars of Wikipedia](https://outreach.wikimedia.org/w/index.php?title=File:Welcome_to_Wikipedia_brochure_EN,_for_print.pdf) (Wikipedia)
+
+[Five Pillars of Wikipedia](https://en.wikipedia.org/wiki/Wikipedia:Five_pillars) (Wikipedia)
 
 [Welcome to Wikipedia](https://outreach.wikimedia.org/w/index.php?title=File:Welcome_to_Wikipedia_brochure_EN,_for_print.pdf) (Wikipedia)
 
@@ -43,5 +44,7 @@
 [What to Do Before the Term Starts](https://outreach.wikimedia.org/wiki/File:The_Essentials_-_Wikipedia_Education_Program_US_Canada.pdf) (Wikimedia)
 
 [A 12-Week Assignment to Write a Wikipedia Article](https://outreach.wikimedia.org/wiki/File:Sample_Syllabus_for_Wikipedia_assignment.pdf) (Wikimedia)
+
+[Editing and Contributing to Wikipedia](https://guides.library.cornell.edu/wikipedia), Suzette Newberry (Cornell Ubiversity Library)
 
 [Teach With Wikipedia](https://wikiedu.org/teach-with-wikipedia/) (WikiEdu)
