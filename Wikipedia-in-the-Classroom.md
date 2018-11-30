@@ -25,6 +25,8 @@
 [How to Organize Your Own Wikipedia Edit-a-Thon](https://www.chronicle.com/blogs/profhacker/how-to-organize-your-own-wikipedia-edit-a-thon/49757), Adeline Koh
 
 ## Case Studies
+[Whose Knowledge](https://whoseknowledge.org/)
+
 [How Professors Are Teaching With Wikipedia](https://outreach.wikimedia.org/wiki/File:Wikipedia_Education_Program_Case_Studies.pdf) (Wikimedia)
 
 [Indigenizing Wikipedia: Student Accountability to Native American Authors on the World’s Largest Encyclopedia](https://epress.trincoll.edu/webwriting/chapter/senier/), Siobhan Senier (University of New Hampshire)
